@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="75mm" viewBox="0 0 518.74 212.60">
+<defs>
+<marker id="a-ink" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#333333"/></marker>
+<marker id="a-ctrl" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#1F5FA8"/></marker>
+<marker id="a-drive" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B23A2E"/></marker>
+<marker id="a-power" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B26A00"/></marker>
+<marker id="a-mech" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#5B6570"/></marker>
+<marker id="a-accent" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#0F7A6C"/></marker>
+</defs>
+<rect width="518.74" height="212.60" fill="#FFFFFF"/>
+<text x="259.37" y="16.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.40" font-weight="bold" fill="#1A1A1A" >Replication workflow: from fabrication files to a tuned flapping mechanism</text>
+<text x="259.37" y="27.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="normal" fill="#1A1A1A" >Each step has a measurable checkpoint; do not proceed until the previous checkpoint passes</text>
+<line x1="10.00" y1="34.00" x2="508.74" y2="34.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<rect x="14.00" y="58.00" width="86.00" height="70.00" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.8"/>
+<circle cx="26.00" cy="70.00" r="6.00" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="26.00" y="72.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >1</text>
+<text x="57.00" y="96.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >Fabricate PCB</text>
+<text x="57.00" y="105.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >Gerber → FR-4</text>
+<rect x="43.00" y="111.00" width="28.00" height="9.00" rx="1" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.6"/>
+<line x1="46.00" y1="113.00" x2="46.00" y2="118.00" stroke="#0F7A6C" stroke-width="0.5"/>
+<line x1="53.00" y1="113.00" x2="53.00" y2="118.00" stroke="#0F7A6C" stroke-width="0.5"/>
+<line x1="60.00" y1="113.00" x2="60.00" y2="118.00" stroke="#0F7A6C" stroke-width="0.5"/>
+<line x1="67.00" y1="113.00" x2="67.00" y2="118.00" stroke="#0F7A6C" stroke-width="0.5"/>
+<text x="57.00" y="140.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#0F7A6C" >✓  5 V / 3.7 V rails</text>
+<path d="M 103.00,93.00 L 113.00,93.00" fill="none" stroke="#D9D9D9" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)"/>
+<rect x="116.00" y="58.00" width="86.00" height="70.00" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.8"/>
+<circle cx="128.00" cy="70.00" r="6.00" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="128.00" y="72.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >2</text>
+<text x="159.00" y="96.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >SMT assembly</text>
+<text x="159.00" y="105.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >BOM + pick-and-place</text>
+<rect x="149.00" y="111.00" width="20.00" height="9.00" rx="1" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.6"/>
+<line x1="146.00" y1="113.50" x2="149.00" y2="113.50" stroke="#1F5FA8" stroke-width="0.5"/>
+<line x1="169.00" y1="113.50" x2="172.00" y2="113.50" stroke="#1F5FA8" stroke-width="0.5"/>
+<line x1="146.00" y1="116.00" x2="149.00" y2="116.00" stroke="#1F5FA8" stroke-width="0.5"/>
+<line x1="169.00" y1="116.00" x2="172.00" y2="116.00" stroke="#1F5FA8" stroke-width="0.5"/>
+<line x1="146.00" y1="118.50" x2="149.00" y2="118.50" stroke="#1F5FA8" stroke-width="0.5"/>
+<line x1="169.00" y1="118.50" x2="172.00" y2="118.50" stroke="#1F5FA8" stroke-width="0.5"/>
+<text x="159.00" y="140.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#0F7A6C" >✓  no solder bridges</text>
+<path d="M 205.00,93.00 L 215.00,93.00" fill="none" stroke="#D9D9D9" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)"/>
+<rect x="218.00" y="58.00" width="86.00" height="70.00" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.8"/>
+<circle cx="230.00" cy="70.00" r="6.00" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="230.00" y="72.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >3</text>
+<text x="261.00" y="96.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >Print / cut structure</text>
+<text x="261.00" y="105.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >STEP / STL / DXF</text>
+<polygon points="249.00,120.00 257.00,111.00 271.00,111.00 271.00,120.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.6" stroke-linejoin="round"/>
+<line x1="251.00" y1="114.00" x2="269.00" y2="114.00" stroke="#5B6570" stroke-width="0.4"/>
+<line x1="251.00" y1="116.50" x2="269.00" y2="116.50" stroke="#5B6570" stroke-width="0.4"/>
+<line x1="251.00" y1="119.00" x2="269.00" y2="119.00" stroke="#5B6570" stroke-width="0.4"/>
+<text x="261.00" y="140.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#0F7A6C" >✓  0.2 mm layers</text>
+<path d="M 307.00,93.00 L 317.00,93.00" fill="none" stroke="#D9D9D9" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)"/>
+<rect x="320.00" y="58.00" width="86.00" height="70.00" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.8"/>
+<circle cx="332.00" cy="70.00" r="6.00" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="332.00" y="72.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >4</text>
+<text x="363.00" y="96.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >Mechanical assembly</text>
+<text x="363.00" y="105.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >bearings · motors · links</text>
+<circle cx="363.00" cy="115.00" r="6.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.6"/>
+<line x1="368.00" y1="115.00" x2="371.00" y2="115.00" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="366.54" y1="118.54" x2="368.66" y2="120.66" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="363.00" y1="120.00" x2="363.00" y2="123.00" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="359.46" y1="118.54" x2="357.34" y2="120.66" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="358.00" y1="115.00" x2="355.00" y2="115.00" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="359.46" y1="111.46" x2="357.34" y2="109.34" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="363.00" y1="110.00" x2="363.00" y2="107.00" stroke="#B23A2E" stroke-width="0.5"/>
+<line x1="366.54" y1="111.46" x2="368.66" y2="109.34" stroke="#B23A2E" stroke-width="0.5"/>
+<text x="363.00" y="140.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#0F7A6C" >✓  free full stroke</text>
+<path d="M 409.00,93.00 L 419.00,93.00" fill="none" stroke="#D9D9D9" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ink)"/>
+<rect x="422.00" y="58.00" width="86.00" height="70.00" rx="4" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="0.8"/>
+<circle cx="434.00" cy="70.00" r="6.00" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="434.00" y="72.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >5</text>
+<text x="465.00" y="96.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >Power-up &amp; tune</text>
+<text x="465.00" y="105.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >5 V rail · 4.8 Hz</text>
+<rect x="451.00" y="110.00" width="28.00" height="12.00" rx="1" fill="#FFFFFF" stroke="#333333" stroke-width="0.6"/>
+<path d="M 454.0,117 L 459.0,117 L 459.0,113 L 464.0,113 L 464.0,117 L 469.0,117 L 469.0,113 L 474.0,113" fill="none" stroke="#B26A00" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465.00" y="140.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#0F7A6C" >✓  67 % duty · 3 phases</text>
+<line x1="10.00" y1="158.00" x2="509.00" y2="158.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="14.00" y="169.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#1A1A1A" >Fabrication inputs</text>
+<text x="14.00" y="178.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >electronics/output/gerber  ·  electronics/output/bom  ·  electronics/output/pick_and_place</text>
+<text x="14.00" y="186.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >mechanical/output/3dp (STEP)  ·  mechanical/output/laser (STL → DXF for laser cutting)</text>
+<text x="14.00" y="194.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >Full sequence, tools and troubleshooting: docs/en/assembly_guide.md  ·  中文: docs/zh-CN/assembly_guide.md</text>
+</svg>

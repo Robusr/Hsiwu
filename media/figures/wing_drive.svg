@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="110mm" viewBox="0 0 518.74 311.81">
+<defs>
+<marker id="a-ink" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#333333"/></marker>
+<marker id="a-ctrl" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#1F5FA8"/></marker>
+<marker id="a-drive" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B23A2E"/></marker>
+<marker id="a-power" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B26A00"/></marker>
+<marker id="a-mech" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#5B6570"/></marker>
+<marker id="a-accent" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#0F7A6C"/></marker>
+</defs>
+<rect width="518.74" height="311.81" fill="#FFFFFF"/>
+<text x="259.37" y="16.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.40" font-weight="bold" fill="#1A1A1A" >Wing drive and segment articulation</text>
+<text x="259.37" y="27.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="normal" fill="#1A1A1A" >One wing carries three independently driven segments; the opposite wing is a mirror image, giving six actuators in total</text>
+<line x1="10.00" y1="34.00" x2="508.74" y2="34.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<rect x="10.00" y="42.00" width="242.00" height="218.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="260.00" y="42.00" width="124.00" height="218.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="392.00" y="42.00" width="117.00" height="218.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<text x="13.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="7.90" font-weight="bold" fill="#1A1A1A" >(a)  One wing: 3 segments, 3 actuators</text>
+<text x="263.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="7.90" font-weight="bold" fill="#1A1A1A" >(b)  Reference crank-rocker</text>
+<text x="395.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="7.90" font-weight="bold" fill="#1A1A1A" >(c)  Prototype lead-screw chain</text>
+<rect x="30.00" y="98.00" width="46.00" height="112.00" rx="4" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.9"/>
+<polygon points="40.00,101.00 66.00,101.00 62.00,206.00 44.00,206.00" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="76.00,110.00 230.00,78.00 230.00,94.00 76.00,126.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="76.00,140.00 230.00,134.00 230.00,150.00 76.00,156.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="76.00,170.00 230.00,184.00 230.00,200.00 76.00,186.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<circle cx="76.00" cy="118.00" r="1.50" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="76.00" cy="148.00" r="1.50" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="76.00" cy="178.00" r="1.50" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<line x1="80.00" y1="118.00" x2="200.00" y2="94.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="114.70" y1="109.70" x2="117.30" y2="111.90" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="144.70" y1="103.70" x2="147.30" y2="105.90" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="174.70" y1="97.70" x2="177.30" y2="99.90" stroke="#5B6570" stroke-width="0.5"/>
+<circle cx="80.00" cy="118.00" r="3.20" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="74.80" y1="118.00" x2="76.80" y2="118.00" stroke="#B23A2E" stroke-width="0.8"/>
+<rect x="152.00" y="100.72" width="4.80" height="4.80" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<line x1="154.40" y1="103.12" x2="150.00" y2="99.12" stroke="#5B6570" stroke-width="0.6"/>
+<line x1="80.00" y1="148.00" x2="200.00" y2="142.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="114.70" y1="145.10" x2="117.30" y2="147.30" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="144.70" y1="143.60" x2="147.30" y2="145.80" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="174.70" y1="142.10" x2="177.30" y2="144.30" stroke="#5B6570" stroke-width="0.5"/>
+<circle cx="80.00" cy="148.00" r="3.20" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="74.80" y1="148.00" x2="76.80" y2="148.00" stroke="#B23A2E" stroke-width="0.8"/>
+<rect x="152.00" y="141.88" width="4.80" height="4.80" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<line x1="154.40" y1="144.28" x2="150.00" y2="140.28" stroke="#5B6570" stroke-width="0.6"/>
+<line x1="80.00" y1="178.00" x2="200.00" y2="192.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="114.70" y1="181.10" x2="117.30" y2="183.30" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="144.70" y1="184.60" x2="147.30" y2="186.80" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="174.70" y1="188.10" x2="177.30" y2="190.30" stroke="#5B6570" stroke-width="0.5"/>
+<circle cx="80.00" cy="178.00" r="3.20" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="74.80" y1="178.00" x2="76.80" y2="178.00" stroke="#B23A2E" stroke-width="0.8"/>
+<rect x="152.00" y="184.28" width="4.80" height="4.80" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<line x1="154.40" y1="186.68" x2="150.00" y2="182.68" stroke="#5B6570" stroke-width="0.6"/>
+<text x="218.00" y="100.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1A1A1A" >L</text>
+<text x="218.00" y="142.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1A1A1A" >M</text>
+<text x="218.00" y="192.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1A1A1A" >T</text>
+<path d="M 234,82 C 240,120 240,166 234,200" fill="none" stroke="#B23A2E" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 234,200 C 240,166 240,120 234,82" fill="none" stroke="#B23A2E" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<text x="214.00" y="214.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >70° stroke target</text>
+<line x1="82.00" y1="114.00" x2="110.00" y2="72.00" stroke="#5B6570" stroke-width="0.6"/>
+<text x="112.00" y="70.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >3× geared hollow-cup motors</text>
+<line x1="176.00" y1="132.00" x2="162.00" y2="142.00" stroke="#5B6570" stroke-width="0.6"/>
+<text x="178.00" y="130.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >lead screw P = 0.4 mm</text>
+<line x1="150.00" y1="148.00" x2="182.00" y2="160.00" stroke="#5B6570" stroke-width="0.6"/>
+<text x="184.00" y="162.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >nut + link</text>
+<text x="53.00" y="220.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >central support</text>
+<text x="53.00" y="228.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >+ custom PCB</text>
+<text x="150.00" y="236.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >L leading  ·  M middle  ·  T trailing</text>
+<text x="150.00" y="244.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >×2 mirrored wings  →  6 motors, 6 screws, 6 linkages</text>
+<text x="150.00" y="252.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >skeletal prototype; no membrane installed</text>
+<line x1="270.00" y1="206.00" x2="376.00" y2="206.00" stroke="#333333" stroke-width="0.9"/>
+<line x1="272.00" y1="206.00" x2="269.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="280.00" y1="206.00" x2="277.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="288.00" y1="206.00" x2="285.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="296.00" y1="206.00" x2="293.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="304.00" y1="206.00" x2="301.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="312.00" y1="206.00" x2="309.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="320.00" y1="206.00" x2="317.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="328.00" y1="206.00" x2="325.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="336.00" y1="206.00" x2="333.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="344.00" y1="206.00" x2="341.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="352.00" y1="206.00" x2="349.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="360.00" y1="206.00" x2="357.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="368.00" y1="206.00" x2="365.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<circle cx="280.00" cy="206.00" r="2.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+<circle cx="360.00" cy="206.00" r="2.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+<circle cx="302.00" cy="174.00" r="1.80" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<circle cx="344.00" cy="188.00" r="1.80" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="280.00" y1="206.00" x2="302.00" y2="174.00" stroke="#1A1A1A" stroke-width="2.0"/>
+<line x1="302.00" y1="174.00" x2="344.00" y2="188.00" stroke="#1A1A1A" stroke-width="1.6"/>
+<line x1="360.00" y1="206.00" x2="344.00" y2="188.00" stroke="#1A1A1A" stroke-width="1.6"/>
+<circle cx="280.00" cy="206.00" r="5.00" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="280.00" y="208.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="bold" fill="#1F5FA8" >M</text>
+<path d="M 274,198 A 8,8 0 1 1 286,198" fill="none" stroke="#1F5FA8" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ctrl)"/>
+<path d="M 348,196 A 14,14 0 0 1 356,186" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<text x="288.00" y="168.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >crank</text>
+<text x="320.00" y="178.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >coupler</text>
+<text x="362.00" y="192.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >rocker</text>
+<text x="352.00" y="182.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="bold" fill="#1A1A1A" >θ</text>
+<text x="320.00" y="218.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >ground link</text>
+<text x="318.00" y="228.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >continuous rotation</text>
+<text x="318.00" y="236.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >→ rocker oscillation</text>
+<text x="318.00" y="244.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >reference: Qi &amp; Zhang (2020)</text>
+<line x1="400.00" y1="206.00" x2="505.00" y2="206.00" stroke="#333333" stroke-width="0.9"/>
+<line x1="402.00" y1="206.00" x2="399.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="410.00" y1="206.00" x2="407.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="418.00" y1="206.00" x2="415.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="426.00" y1="206.00" x2="423.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="434.00" y1="206.00" x2="431.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="442.00" y1="206.00" x2="439.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="450.00" y1="206.00" x2="447.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="458.00" y1="206.00" x2="455.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="466.00" y1="206.00" x2="463.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="474.00" y1="206.00" x2="471.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="482.00" y1="206.00" x2="479.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="490.00" y1="206.00" x2="487.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="498.00" y1="206.00" x2="495.00" y2="211.00" stroke="#333333" stroke-width="0.5"/>
+<circle cx="405.00" cy="190.00" r="5.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="405.00" y="192.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#B23A2E" >M</text>
+<rect x="413.00" y="186.00" width="7.00" height="8.00" rx="1" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<line x1="420.00" y1="190.00" x2="472.00" y2="190.00" stroke="#333333" stroke-width="1.6"/>
+<line x1="424.00" y1="188.00" x2="426.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="428.00" y1="188.00" x2="430.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="432.00" y1="188.00" x2="434.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="436.00" y1="188.00" x2="438.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="440.00" y1="188.00" x2="442.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="444.00" y1="188.00" x2="446.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="448.00" y1="188.00" x2="450.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="452.00" y1="188.00" x2="454.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="456.00" y1="188.00" x2="458.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="460.00" y1="188.00" x2="462.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="464.00" y1="188.00" x2="466.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<line x1="468.00" y1="188.00" x2="470.00" y2="192.00" stroke="#333333" stroke-width="0.5"/>
+<rect x="446.00" y="185.00" width="7.00" height="10.00" rx="1" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<line x1="453.00" y1="190.00" x2="478.00" y2="172.00" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="478.00" cy="172.00" r="1.80" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="488.00" y1="206.00" x2="478.00" y2="172.00" stroke="#1A1A1A" stroke-width="1.8"/>
+<circle cx="488.00" cy="206.00" r="2.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.9"/>
+<polygon points="478.00,172.00 503.00,150.00 507.00,156.00 482.00,178.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.8" stroke-linejoin="round"/>
+<path d="M 450,202 L 438,202" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 450,202 L 462,202" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 486,196 A 14,14 0 0 1 494,184" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<text x="407.00" y="178.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >motor</text>
+<text x="422.00" y="178.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >lead screw</text>
+<text x="456.00" y="186.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >nut</text>
+<text x="462.00" y="174.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >link</text>
+<text x="500.00" y="158.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >segment</text>
+<text x="448.00" y="224.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.10" font-weight="normal" fill="#1A1A1A" >motor reverses</text>
+<text x="448.00" y="232.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.10" font-weight="normal" fill="#1A1A1A" >each half-cycle</text>
+<text x="448.00" y="240.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.10" font-weight="normal" fill="#1A1A1A" >P = 0.4 mm · Δx</text>
+<text x="448.00" y="248.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.10" font-weight="normal" fill="#1A1A1A" >rocker output θ</text>
+<line x1="10.00" y1="262.00" x2="509.00" y2="262.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="14.00" y="272.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#1A1A1A" >Kinematic note</text>
+<text x="14.00" y="281.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >The reference crank-rocker (b) is retained as a kinematic benchmark. The prototype (c) replaces the crank with a lead screw:</text>
+<text x="14.00" y="289.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >the nut translates and drives the segment linkage, and the H-bridge reverses the motor each half-cycle. The target 70°</text>
+<text x="14.00" y="297.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >stroke is from the reference and has not yet been measured on the prototype. Confirm against final_assembly.SLDASM.</text>
+</svg>

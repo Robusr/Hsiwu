@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="132mm" viewBox="0 0 518.74 374.17">
+<defs>
+<marker id="a-ink" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#333333"/></marker>
+<marker id="a-ctrl" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#1F5FA8"/></marker>
+<marker id="a-drive" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B23A2E"/></marker>
+<marker id="a-power" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B26A00"/></marker>
+<marker id="a-mech" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#5B6570"/></marker>
+<marker id="a-accent" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#0F7A6C"/></marker>
+</defs>
+<rect width="518.74" height="374.17" fill="#FFFFFF"/>
+<text x="259.37" y="16.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.60" font-weight="bold" fill="#1A1A1A" >Hsiwu: A Purely Analog, Three-Segment Biomimetic Bat Flapping-Wing System</text>
+<text x="259.37" y="27.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.50" font-weight="normal" fill="#1A1A1A" >MCU-less  ·  3 independently tunable analog channels  ·  6 mirrored wing actuators  ·  3.7 V single-cell input  ·  single 5 V rail</text>
+<line x1="10.00" y1="34.00" x2="508.74" y2="34.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<rect x="10.00" y="42.00" width="152.00" height="300.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="170.00" y="42.00" width="182.00" height="300.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="360.00" y="42.00" width="149.00" height="300.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<text x="13.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="8.20" font-weight="bold" fill="#1A1A1A" >(a)  Mechanical architecture</text>
+<text x="173.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="8.20" font-weight="bold" fill="#1A1A1A" >(b)  Analog control &amp; power chain</text>
+<text x="363.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="8.20" font-weight="bold" fill="#1A1A1A" >(c)  Timing &amp; bench validation</text>
+<rect x="76.00" y="122.00" width="40.00" height="88.00" rx="4" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.9"/>
+<polygon points="86.00,125.00 106.00,125.00 102.00,200.00 90.00,200.00" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.8" stroke-linejoin="round"/>
+<polygon points="112.00,132.00 160.00,108.00 160.00,120.00 112.00,144.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="112.00,158.00 160.00,150.00 160.00,162.00 112.00,170.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="112.00,184.00 160.00,190.00 160.00,202.00 112.00,198.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="92.00,132.00 44.00,108.00 44.00,120.00 92.00,144.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="92.00,158.00 44.00,150.00 44.00,162.00 92.00,170.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<polygon points="92.00,184.00 44.00,190.00 44.00,202.00 92.00,198.00" fill="#F3F4F6" stroke="#5B6570" stroke-width="0.85" stroke-linejoin="round"/>
+<circle cx="112.00" cy="138.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="112.00" cy="164.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="112.00" cy="191.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="92.00" cy="138.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="92.00" cy="164.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<circle cx="92.00" cy="191.00" r="1.40" fill="#FFFFFF" stroke="#5B6570" stroke-width="0.7"/>
+<line x1="112.00" y1="132.00" x2="150.00" y2="117.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="122.20" y1="126.50" x2="124.60" y2="128.50" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="131.70" y1="122.75" x2="134.10" y2="124.75" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="141.20" y1="119.00" x2="143.60" y2="121.00" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="112.00" y1="158.00" x2="150.00" y2="152.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="122.20" y1="155.20" x2="124.60" y2="157.20" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="131.70" y1="153.70" x2="134.10" y2="155.70" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="141.20" y1="152.20" x2="143.60" y2="154.20" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="112.00" y1="184.00" x2="150.00" y2="189.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="122.20" y1="184.50" x2="124.60" y2="186.50" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="131.70" y1="185.75" x2="134.10" y2="187.75" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="141.20" y1="187.00" x2="143.60" y2="189.00" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="92.00" y1="132.00" x2="54.00" y2="117.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="79.40" y1="126.50" x2="81.80" y2="128.50" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="69.90" y1="122.75" x2="72.30" y2="124.75" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="60.40" y1="119.00" x2="62.80" y2="121.00" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="92.00" y1="158.00" x2="54.00" y2="152.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="79.40" y1="155.20" x2="81.80" y2="157.20" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="69.90" y1="153.70" x2="72.30" y2="155.70" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="60.40" y1="152.20" x2="62.80" y2="154.20" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="92.00" y1="184.00" x2="54.00" y2="189.00" stroke="#5B6570" stroke-width="0.8"/>
+<line x1="79.40" y1="184.50" x2="81.80" y2="186.50" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="69.90" y1="185.75" x2="72.30" y2="187.75" stroke="#5B6570" stroke-width="0.5"/>
+<line x1="60.40" y1="187.00" x2="62.80" y2="189.00" stroke="#5B6570" stroke-width="0.5"/>
+<circle cx="112.00" cy="132.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="107.00" y1="132.00" x2="109.00" y2="132.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="112.00" cy="158.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="107.00" y1="158.00" x2="109.00" y2="158.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="112.00" cy="184.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="107.00" y1="184.00" x2="109.00" y2="184.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="92.00" cy="132.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="87.00" y1="132.00" x2="89.00" y2="132.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="92.00" cy="158.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="87.00" y1="158.00" x2="89.00" y2="158.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="92.00" cy="184.00" r="3.00" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="87.00" y1="184.00" x2="89.00" y2="184.00" stroke="#B23A2E" stroke-width="0.8"/>
+<rect x="132.70" y="119.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<rect x="132.70" y="147.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<rect x="132.70" y="184.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<rect x="66.70" y="119.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<rect x="66.70" y="147.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<rect x="66.70" y="184.70" width="4.60" height="4.60" rx="0.8" fill="#FFFFFF" stroke="#333333" stroke-width="0.7"/>
+<text x="150.00" y="115.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >L</text>
+<text x="150.00" y="154.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >M</text>
+<text x="150.00" y="194.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="bold" fill="#1A1A1A" >T</text>
+<circle cx="104.00" cy="216.00" r="4.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/><text x="104.00" y="218.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#1A1A1A" >1</text>
+<circle cx="118.00" cy="120.00" r="4.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/><text x="118.00" y="122.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#1A1A1A" >2</text>
+<circle cx="138.00" cy="164.00" r="4.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/><text x="138.00" y="166.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#1A1A1A" >3</text>
+<circle cx="156.00" cy="130.00" r="4.20" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/><text x="156.00" y="132.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#1A1A1A" >4</text>
+<path d="M 164,112 C 170,132 170,168 164,196" fill="none" stroke="#B23A2E" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 164,196 C 170,168 170,132 164,112" fill="none" stroke="#B23A2E" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<text x="14.00" y="238.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1A1A1A" >1  central support + custom PCB (19 × 80 mm)</text>
+<text x="14.00" y="246.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1A1A1A" >2  hollow-cup geared motor (×6; 3 per wing)</text>
+<text x="14.00" y="255.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1A1A1A" >3  lead screw + nut + linkage (P = 0.4 mm)</text>
+<text x="14.00" y="263.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.70" font-weight="normal" fill="#1A1A1A" >4  wing segment: L leading · M middle · T trailing</text>
+<rect x="14.00" y="272.00" width="144.00" height="28.00" rx="2" fill="none" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="86.00" y="282.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >Current prototype: skeletal linkage; no wing membrane.</text>
+<text x="86.00" y="290.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >Membrane integration and flight testing are future work.</text>
+<text x="86.00" y="228.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >70° stroke target (reference; not measured)</text>
+<text x="86.00" y="316.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >Top view at neutral  ·  each segment hinges independently</text>
+<text x="86.00" y="324.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.30" font-weight="normal" fill="#1A1A1A" >6 motors → 6 lead screws → 6 linkages</text>
+<rect x="176.00" y="62.00" width="18.00" height="10.00" rx="1.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="179.00" y1="73.50" x2="179.00" y2="76.00" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="191.00" y1="73.50" x2="191.00" y2="76.00" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="185.00" y="69.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >3.7 V</text>
+<path d="M 195.00,67.00 L 204.00,67.00" fill="none" stroke="#5B6570" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-mech)"/>
+<rect x="204.00" y="59.00" width="26.00" height="16.00" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+<text x="217.00" y="69.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1A1A1A" >SW2</text>
+<path d="M 230.00,67.00 L 238.00,67.00" fill="none" stroke="#5B6570" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-mech)"/>
+<rect x="238.00" y="56.00" width="62.00" height="22.00" rx="3" fill="#FFF4E0" stroke="#B26A00" stroke-width="0.9"/>
+<text x="269.00" y="66.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1A1A1A" >MT3608 boost</text>
+<text x="269.00" y="73.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.90" font-weight="normal" fill="#1A1A1A" >3.7 → 5.0 V</text>
+<path d="M 300.00,67.00 L 310.00,67.00" fill="none" stroke="#B26A00" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-power)"/>
+<line x1="310.00" y1="67.00" x2="348.00" y2="67.00" stroke="#B26A00" stroke-width="1.0"/>
+<text x="329.00" y="62.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#B26A00" >5 V rail</text>
+<text x="269.00" y="86.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >Vout ≈ 4.96 V  (R1 16k / R2 2.2k)</text>
+<text x="269.00" y="93.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >L1 10 µH · D1 SS34 · C1/C2 22 µF</text>
+<text x="269.00" y="100.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >D1 is the boost rectifier; no LDO</text>
+<rect x="178.00" y="123.00" width="48.00" height="34.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="202.00" y="134.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 A</text>
+<text x="202.00" y="143.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1A1A1A" >4.8 Hz</text>
+<text x="182.00" y="128.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >U6</text>
+<text x="222.00" y="128.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 226.00,140.00 L 234.00,140.00" fill="none" stroke="#1F5FA8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ctrl)"/>
+<rect x="272.00" y="121.00" width="54.00" height="38.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="299.00" y="133.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >L293D A</text>
+<text x="299.00" y="142.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.90" font-weight="normal" fill="#1A1A1A" >2× H-bridge</text>
+<text x="276.00" y="126.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#B23A2E" >U1</text>
+<text x="322.00" y="126.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 326.00,140.00 L 332.00,140.00" fill="none" stroke="#B23A2E" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="337.00" cy="136.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="136.00" x2="334.20" y2="136.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="337.00" cy="145.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="145.00" x2="334.20" y2="145.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="337.00" y="155.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M1/M2</text>
+<rect x="178.00" y="183.00" width="48.00" height="34.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="202.00" y="194.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 B</text>
+<text x="202.00" y="203.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1A1A1A" >4.8 Hz</text>
+<text x="182.00" y="188.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >U7</text>
+<text x="222.00" y="188.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 226.00,200.00 L 234.00,200.00" fill="none" stroke="#1F5FA8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ctrl)"/>
+<rect x="272.00" y="181.00" width="54.00" height="38.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="299.00" y="193.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >L293D B</text>
+<text x="299.00" y="202.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.90" font-weight="normal" fill="#1A1A1A" >2× H-bridge</text>
+<text x="276.00" y="186.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#B23A2E" >U2</text>
+<text x="322.00" y="186.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 326.00,200.00 L 332.00,200.00" fill="none" stroke="#B23A2E" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="337.00" cy="196.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="196.00" x2="334.20" y2="196.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="337.00" cy="205.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="205.00" x2="334.20" y2="205.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="337.00" y="215.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M3/M4</text>
+<rect x="178.00" y="243.00" width="48.00" height="34.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="202.00" y="254.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 C</text>
+<text x="202.00" y="263.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="normal" fill="#1A1A1A" >4.8 Hz</text>
+<text x="182.00" y="248.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >U8</text>
+<text x="222.00" y="248.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 226.00,260.00 L 234.00,260.00" fill="none" stroke="#1F5FA8" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-ctrl)"/>
+<rect x="272.00" y="241.00" width="54.00" height="38.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="299.00" y="253.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >L293D C</text>
+<text x="299.00" y="262.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.90" font-weight="normal" fill="#1A1A1A" >2× H-bridge</text>
+<text x="276.00" y="246.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#B23A2E" >U3</text>
+<text x="322.00" y="246.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<path d="M 326.00,260.00 L 332.00,260.00" fill="none" stroke="#B23A2E" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="337.00" cy="256.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="256.00" x2="334.20" y2="256.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="337.00" cy="265.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="332.20" y1="265.00" x2="334.20" y2="265.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="337.00" y="275.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M5/M6</text>
+<rect x="234.00" y="108.00" width="30.00" height="170.00" rx="3" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.9"/>
+<polygon points="240.00,136.00 240.00,144.00 247.00,140.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="248.60" cy="140.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<path d="M 258.00,140.00 L 266.00,140.00" fill="none" stroke="#0F7A6C" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-accent)"/>
+<text x="247.00" y="153.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >/A</text>
+<polygon points="240.00,196.00 240.00,204.00 247.00,200.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="248.60" cy="200.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<path d="M 258.00,200.00 L 266.00,200.00" fill="none" stroke="#0F7A6C" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-accent)"/>
+<text x="247.00" y="213.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >/B</text>
+<polygon points="240.00,256.00 240.00,264.00 247.00,260.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="248.60" cy="260.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<path d="M 258.00,260.00 L 266.00,260.00" fill="none" stroke="#0F7A6C" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-accent)"/>
+<text x="247.00" y="273.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >/C</text>
+<text x="249.00" y="118.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.30" font-weight="bold" fill="#1A1A1A" >74HC04</text>
+<text x="249.00" y="126.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >U5 · 3× NOT</text>
+<text x="180.00" y="292.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >R3/R5/R7 = 10 kΩ  ·  R4/R10/R11 = 100 kΩ trim  ·  C3/C5/C7 = 10 µF</text>
+<text x="180.00" y="300.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >f = 1.44 / ((R_A + 2R_B) C)  ·  duty ≈ 67 % at 4.8 Hz</text>
+<text x="180.00" y="310.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >3 independent channels  ·  each L293D drives a mirrored pair</text>
+<text x="180.00" y="318.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >6 motors total  ·  U1–U3 = L293DD (SOP-20)</text>
+<text x="180.00" y="326.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >U6–U8 = NE555DR (SOIC-8)  ·  no MCU / no firmware</text>
+<text x="366.00" y="92.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1F5FA8" >SA</text>
+<path d="M 372.00,88.00 L 413.35,88.00 L 413.35,101.00 L 434.00,101.00 L 434.00,88.00 L 475.35,88.00 L 475.35,101.00 L 496.00,101.00" fill="none" stroke="#1F5FA8" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366.00" y="116.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1F5FA8" >SB</text>
+<path d="M 372.00,125.00 L 375.72,125.00 L 375.72,112.00 L 417.07,112.00 L 417.07,125.00 L 437.72,125.00 L 437.72,112.00 L 479.07,112.00 L 479.07,125.00 L 496.00,125.00" fill="none" stroke="#1F5FA8" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366.00" y="140.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1F5FA8" >SC</text>
+<path d="M 372.00,149.00 L 379.44,149.00 L 379.44,136.00 L 420.79,136.00 L 420.79,149.00 L 441.44,149.00 L 441.44,136.00 L 482.79,136.00 L 482.79,149.00 L 496.00,149.00" fill="none" stroke="#1F5FA8" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="366.00" y="164.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#0F7A6C" >MA = /SA</text>
+<path d="M 372.00,173.00 L 413.35,173.00 L 413.35,160.00 L 434.00,160.00 L 434.00,173.00 L 475.35,173.00 L 475.35,160.00 L 496.00,160.00" fill="none" stroke="#0F7A6C" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="413.35" y1="84.00" x2="413.35" y2="178.00" stroke="#CFCFCF" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="434.00" y1="84.00" x2="434.00" y2="178.00" stroke="#CFCFCF" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="372.00" y1="180.00" x2="496.00" y2="180.00" stroke="#333333" stroke-width="0.7"/>
+<line x1="372.00" y1="180.00" x2="372.00" y2="183.00" stroke="#333333" stroke-width="0.6"/>
+<text x="372.00" y="190.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >0</text>
+<line x1="434.00" y1="180.00" x2="434.00" y2="183.00" stroke="#333333" stroke-width="0.6"/>
+<text x="434.00" y="190.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >208</text>
+<line x1="496.00" y1="180.00" x2="496.00" y2="183.00" stroke="#333333" stroke-width="0.6"/>
+<text x="496.00" y="190.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >416</text>
+<text x="434.00" y="198.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >time (ms)</text>
+<text x="372.00" y="74.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#B23A2E" >T = 208 ms  ·  f = 4.8 Hz</text>
+<text x="372.00" y="81.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#B23A2E" >tH = 139 ms  ·  tL = 69 ms  ·  duty ≈ 67 %</text>
+<line x1="372.00" y1="207.00" x2="381.00" y2="207.00" stroke="#1F5FA8" stroke-width="1.0"/>
+<text x="384.00" y="209.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >channel output</text>
+<line x1="434.00" y1="207.00" x2="443.00" y2="207.00" stroke="#0F7A6C" stroke-width="1.0"/>
+<text x="446.00" y="209.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >complementary</text>
+<text x="372.00" y="217.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >illustrative phase; channels are free-running (no hard sync)</text>
+<rect x="363.00" y="228.00" width="142.00" height="100.00" rx="3" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<text x="369.00" y="239.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="6.60" font-weight="bold" fill="#1A1A1A" >Bench validation</text>
+<text x="369.00" y="250.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >✓  5 V rail and 3.7 V input</text>
+<text x="369.00" y="259.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >✓  4.8 Hz square wave on all 3 channels</text>
+<text x="369.00" y="269.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >✓  complementary inverter outputs</text>
+<text x="369.00" y="278.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >✓  LED and six motors respond</text>
+<text x="369.00" y="288.40" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.50" font-weight="normal" fill="#1A1A1A" >○  full flapping / lift not yet measured</text>
+<text x="369.00" y="302.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >Trim R4/R10/R11 for frequency/phase.</text>
+<text x="369.00" y="310.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >Pairs: A→M1/M2 · B→M3/M4 · C→M5/M6.</text>
+<text x="369.00" y="318.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >Full flapping/lift: not yet measured.</text>
+<line x1="10.00" y1="350.00" x2="508.74" y2="350.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="259.37" y="361.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.30" font-weight="normal" fill="#1A1A1A" >Battery → 5 V boost → three free-running NE555 channels → 74HC04 inversion → three L293D drivers → six mirrored actuators → three-segment flapping.</text>
+</svg>

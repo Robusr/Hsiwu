@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./media/photos/project/front_view.png" alt="Hsiwu - Biomimetic Bat Robot Front Elevation" width="800"/>
+  <img src="./media/photos/project/front_view.png" alt="Hsiwu — front elevation" width="800"/>
 </p>
 
 <h1 align="center">Hsiwu</h1>
 
 <p align="center">
-  <strong>MCU-less Analog Biomimetic Bat Flapping-Wing Robot</strong>
+  <strong>A Purely Analog, Three-Segment Biomimetic Bat Flapping-Wing System</strong>
   <br>
-  Three-segment independently-driven wings with pure analog control
+  MCU-less · three independently tunable analog channels · six mirrored actuators
 </p>
 
 <p align="center">
@@ -17,8 +17,30 @@
   <img src="https://img.shields.io/badge/Make-FDM_3D_Print-f57c00" alt="FDM 3D Printing">
   <img src="https://img.shields.io/badge/Control-Pure_Analog-f0c040" alt="Pure Analog Control">
   <br>
-  <a href="./README.md">English</a> | <a href="./README.zh-CN.md">中文版本</a>
+  <a href="./README.md">English</a> | <a href="./README.zh-CN.md">中文版本</a> | <a href="./README.fr.md">Français</a>
 </p>
+
+---
+
+<p align="center">
+  <img src="./media/figures/system_overview.png" alt="Hsiwu system overview" width="100%"/>
+  <br>
+  <em><strong>Figure 1 — System overview.</strong> (a) Mechanical architecture: two wings, three segments per wing, six mirrored actuators; the current prototype is a skeletal linkage without a membrane. (b) Analog control and power chain: a single 3.7 V → 5.0 V boost rail feeds three free-running NE555 channels, a 74HC04 inverter, and three L293D dual H-bridges; each driver powers a mirrored motor pair. (c) Timing and bench validation: ~4.8 Hz, 208 ms period, ~67% duty, with complementary outputs. The bench checks confirm the 5 V rail and channel oscillation; full flapping and lift remain unmeasured.</em>
+</p>
+
+## At a Glance
+
+| Parameter | Value |
+|---|---|
+| Power input | 3.7 V single-cell LiPo (1S) |
+| Motor rail | 5.0 V from an MT3608 boost (V<sub>out</sub> ≈ 4.96 V) |
+| Control | 3× NE555 astable → 74HC04 → 3× L293D |
+| Actuators | 6× geared hollow-cup motors (3 per wing) |
+| Independent channels | 3; each drives a mirrored motor pair |
+| Design point | f ≈ 4.8 Hz, T ≈ 208 ms, duty ≈ 67% |
+| PCB | 19 × 80 mm, 2-layer, custom contour |
+| MCU / firmware | None |
+| Prototype status | Bench-tested mechanism; no membrane, no flight or lift test |
 
 ---
 
@@ -30,122 +52,164 @@
   <em><strong>Hsi Wu</strong> (西木 / Xī Mù), the Sky Demon of <strong>Jackie Chan Adventures</strong>.</em>
 </p>
 
-The project name **Hsiwu** is derived from **Hsi Wu** (西木), the bat-like **Sky Demon** from *Jackie Chan Adventures* (《成龙历险记》). A fitting namesake: just as Hsi Wu ruled the sky with his segmented, morphing wings, this robot replicates the segmented membrane deformation of a real bat in flight.
+The project name **Hsiwu** is derived from **Hsi Wu** (西木), the bat-like **Sky Demon** from *Jackie Chan Adventures* (《成龙历险记》). A fitting namesake: just as Hsi Wu ruled the sky with his segmented, morphing wings, this prototype reproduces the segmented articulation of a bat wing — here as a mechanical skeleton, with membrane integration still to come.
+
+> The Hsi Wu character image is used as a naming reference only; rights remain with the respective rights holders.
 
 ---
 
-## About The Project
+## About the Project
 
-**Hsiwu** — named after the bat-like Sky Demon — is a biologically inspired bionic bat flapping-wing robot. Unlike conventional single-segment rigid-wing drones, it replicates the segmented membrane deformation of a real bat in flight. Each wing is divided into three independently driven segments — **leading edge**, **middle section**, and **trailing edge** — each powered by its own DC motor.
+**Hsiwu** is a biologically inspired bat flapping-wing prototype. Unlike a conventional single-segment rigid wing, it divides each wing into three independently driven segments — **leading edge**, **middle section**, and **trailing edge** — with one geared hollow-cup motor per segment. The two wings are mirror images, so six motors are driven by three independent analog channels.
 
-The bionic design takes the *Rhinolophus luctus* (great woolly horseshoe bat) as its morphological reference. Through a crank-rocker four-bar linkage mechanism, the continuous rotary motion of each DC motor is converted into the oscillating reciprocating swing that drives the wing segments—faithfully reproducing the coupled flapping-and-stretching kinematics of a real bat wing membrane.
+The kinematic reference is the *Rhinolophus luctus* (woolly horseshoe bat) and the prototype work of Qi & Zhang, *“Design and Manufacture of Bionic Bat Aircraft”* (2020). That paper's crank-rocker four-bar linkage is retained here as a **kinematic benchmark**. The as-built prototype, however, couples each motor to a lead screw; the nut drives the segment linkage and the H-bridge reverses the motor every half-cycle. This difference is shown explicitly in **Figure 5** and should be confirmed against `final_assembly.SLDASM` before publication.
 
-A defining characteristic of this project is its **pure analog control architecture**. The system uses no microcontroller (MCU) and no embedded software whatsoever. Instead, it relies entirely on discrete analog and digital logic circuits — **NE555** timers, **74HC04** inverters, and **L293D** H-bridge drivers — to generate the synchronized periodic reciprocating motion that drives the wings.
+The control architecture is deliberately **MCU-less**: three NE555 astable multivibrators set the flapping rhythm, a 74HC04 provides complementary phases, and three L293D dual H-bridges drive the six motors. Power comes from a single 3.7 V LiPo cell boosted to a 5.0 V rail. No microcontroller, firmware, or programmable logic is used.
 
-The project spans a complete engineering stack: analog electronics design, digital logic, custom PCB layout, mechanical structure modeling (SolidWorks), FDM 3D printing, and hardware assembly and debugging.
-
-> **Reference Paper**: The aerodynamic and mechanical principles are adapted from *"Design and Manufacture of Bionic Bat Aircraft"* (Qi Jinhao, Zhang Weiping, 2020), published in *Machine Design and Research*, Vol. 36, No. 5. The reference prototype achieves a 205 mm wingspan, 17.81 g total mass, 70° flapping angle, ~10 Hz flapping frequency, and ~0.16 N lift under a 3.7 V power supply.
-
-<p align="center">
-  <img src="./media/photos/project/colored_version.png" alt="Hsiwu Full Assembly Render" width="700"/>
-  <br>
-  <em><strong>Figure 0 — Project Overview.</strong> Full-color 3D render of the complete Hsiwu assembly. The bilateral symmetric frame chassis (central support, head support, tail bracket), six independently-driven wing segments (three per side — leading, middle, trailing edges), linkage rods, lead-screw-driven scissor expansion mechanism, and custom-shaped PCB are all visible. This render corresponds to the final assembly state defined in <code>final_assembly.SLDASM</code>.</em>
-</p>
+**Current status.** The electronics and the mechanism have been built and bench-tested. The prototype does not yet carry a wing membrane; mass, wingspan, flapping angle, lift, and flight have not been measured. The 205 mm wingspan, 17.81 g mass, 70° stroke, 10 Hz flapping, and 0.16 N lift reported in the reference paper are **reference values, not claims about this prototype**.
 
 ---
 
 ## Key Features
 
-- **Bio-inspired Wing Kinematics** — Three independently-driven segments per wing (Leading, Middle, Trailing), each with its own DC motor, mimicking the stretching and bending of a real bat's wing membrane. The crank-rocker four-bar linkage converts continuous motor rotation into oscillatory flapping.
-- **Zero MCU / Zero Code** — Pure analog control: NE555 astable multivibrators for timing, 74HC04 hex inverters for phase splitting, and L293D dual H-bridges for bidirectional motor drive. No microcontroller, no firmware, no programming required.
-- **Custom Shaped PCB** — A specialized irregularly-shaped PCB designed in EasyEDA (LCEDA) and Altium Designer, contour-fit to the internal mechanical frame. Integrates power management, signal generation, and motor driving onto a single compact board.
-- **Modular Mechanical Design** — Fully parameterized 3D models built in SolidWorks. Frame components are FDM 3D-printable, assembled with standard M2/M3 screws and hinge linkages for easy tuning and repair.
-- **Integrated Power Management** — Single-cell 3.7V LiPo battery input with MT3608 boost converter (3.7V → 7.35V for motors), on-board LDO regulation (5V for logic), reverse-polarity protection, and power switch with indicator LED.
+- **Three independently tunable analog channels** — three NE555 astables set the rhythm; each channel has its own 100 kΩ trimmer for frequency and phase adjustment.
+- **Six mirrored actuators** — three segments per wing, each with its own geared hollow-cup motor; one L293D dual H-bridge drives a mirrored pair (M1/M2, M3/M4, M5/M6).
+- **Pure analog control** — NE555 timing, 74HC04 inversion, and L293D H-bridges only; no MCU and no firmware.
+- **Single 5 V rail** — a 3.7 V LiPo is boosted to 5.0 V by an MT3608; the same rail supplies the logic ICs and the motor drivers. There is no LDO and no reverse-polarity protection in revision 1.0.
+- **Custom contour PCB** — a 19 × 80 mm, 2-layer board shaped to fit the central support; Gerber, BOM, and pick-and-place files are included.
+- **Modular mechanical design** — SolidWorks source, 14 printable structural parts, six linkage-rod types, and standard M2/M3 fasteners.
+- **Reference benchmark made explicit** — the reference paper's crank-rocker and the prototype's lead-screw chain are drawn side by side (Figure 5), rather than conflated.
 
 ---
 
 ## System Architecture
 
-### 1. Electronics System (`/electronics`)
-
-The core logic is distributed across five functional blocks integrated onto a single custom PCB:
+### 1. Analog control and power chain
 
 <p align="center">
-  <img src="./media/photos/project/PCB_Base_doc.png" alt="Full System Schematic" width="800"/>
+  <img src="./media/figures/electronics_architecture.png" alt="Hsiwu electronics architecture" width="100%"/>
   <br>
-  <em><strong>Figure 1 — Full System Schematic.</strong> Complete circuit diagram showing four functional blocks: (left) MT3608 boost converter with Schottky diode reverse-polarity protection and power switch; (upper-middle) three NE555 astable multivibrator stages generating independent ~4.8 Hz square-wave timing signals; (right) 74HC04 hex inverter for complementary phase generation; (lower) three L293D dual H-bridge drivers, each using one half-bridge channel per motor to produce continuous forward/reverse reciprocation.</em>
+  <em><strong>Figure 2 — Electronics architecture (revision 1.0).</strong> Left: the power path. A 3.7 V 1S LiPo enters through the XH-2A connector (U9) and switch SW2; the MT3608 (U4) boosts to 5.0 V using L1 = 10 µH, D1 = SS34, C1/C2 = 22 µF, and a 16 kΩ/2.2 kΩ feedback divider. D1 is the boost rectifier, not a reverse-polarity diode. Right: three free-running channels. Each NE555 (U6–U8, SOIC-8) drives one 74HC04 gate (U5, SOIC-14) and one L293D (U1–U3, L293DD, SOP-20). Each L293D uses both H-bridges to drive a mirrored motor pair. The design point is f ≈ 4.8 Hz with duty ≈ 67%.</em>
 </p>
 
-| Block | Components | Function |
-|-------|-----------|----------|
-| **Power Supply** | MT3608, LDO, Schottky diode | 3.7V LiPo → 7.35V (boost, motors) + 5V (LDO, logic). Reverse-polarity protection, on/off switch with indicator LED. |
-| **Timing Generation** | 3× NE555 (astable) | Three independent, synchronized square-wave oscillators at ~4.8 Hz. Sets the flapping frequency. Each NE555's RC network can be independently tuned for per-segment timing adjustment. |
-| **Phase Inversion** | 1× 74HC04 hex inverter | Inverts the three NE555 outputs to produce complementary logic levels for H-bridge direction control. Each NE555 output drives one inverter channel, yielding the inverted signal for the opposing half-bridge. |
-| **Motor Drive** | 3× L293D dual H-bridge | Each L293D uses one half-bridge channel per motor. Complementary logic signals produce continuous forward/reverse reciprocation. Built-in flyback diodes protect against inductive kickback. |
-| **PCB Layout** | Custom contour | Vertical modular layout; board outline shaped to fit the internal mechanical frame. Irregular board profile matches the central support chassis curvature. |
+| Block | Parts (revision 1.0) | Function |
+|---|---|---|
+| **Battery input** | U9 XH-2A, SW2 | 3.7 V 1S LiPo input and master switch |
+| **Boost** | U4 MT3608, L1 10 µH, D1 SS34, C1/C2 22 µF, R1 16 kΩ / R2 2.2 kΩ | 3.7 V → 5.0 V; V<sub>out</sub> ≈ 4.96 V |
+| **Timing** | U6–U8 NE555DR (SOIC-8); R3/R5/R7 = 10 kΩ; R4/R10/R11 = 100 kΩ trim; C3/C5/C7 = 10 µF | Three astable channels at ~4.8 Hz |
+| **Phase inversion** | U5 74HC04D (SOIC-14), three gates used | Complementary outputs /SA, /SB, /SC |
+| **Motor drive** | U1–U3 L293DD013TR (SOP-20), two H-bridges per chip | Six motors in mirrored pairs |
+| **Indicator** | LED1 + R6 1 kΩ on the 5 V rail | Power-on indication |
+
+**Key equations** (NE555 astable):
+
+```
+f = 1.44 / ((R_A + 2R_B) · C)
+duty = (R_A + R_B) / (R_A + 2R_B)
+```
+
+At the design point R<sub>A</sub> ≈ 10 kΩ (a 100 kΩ trimmer set near 10 kΩ), R<sub>B</sub> = 10 kΩ, and C = 10 µF, so f ≈ 4.8 Hz and duty ≈ 67%; the period is ≈ 208 ms, with t<sub>H</sub> ≈ 139 ms and t<sub>L</sub> ≈ 69 ms. The trimmer range gives roughly 1.2–7.2 Hz.
+
+**Channel map.**
+
+| Channel | NE555 | Trimmer | L293D | Motor nets |
+|---|---|---|---|---|
+| A | U6 | R10 | U1 | M1 / M2 |
+| B | U7 | R4 | U2 | M3 / M4 |
+| C | U8 | R11 | U3 | M5 / M6 |
+
+The three channels share the 5 V rail but have **no hard synchronization**. They power up near each other and then drift with component tolerance; trim R4/R10/R11 for frequency and phase. The motor-to-segment assignment is set by the harness; confirm the M1–M6 pairing against the PCB silkscreen before wiring.
+
+> **Revision notes.** D1 is the boost rectifier; the input path has no reverse-polarity protection in revision 1.0. The 74HC04's three unused inputs (4A/5A/6A, pins 9/11/13) are left floating on the current board; add pulldowns or tie them to GND in a future revision.
 
 <p align="center">
-  <img src="./media/photos/project/PCB_3d_top.png" alt="3D PCB Render" width="400"/>
-  <img src="./media/photos/project/PCB_top.png" alt="2D Top Layer" width="400"/>
+  <img src="./media/photos/project/PCB_Base_doc.png" alt="Original EasyEDA schematic" width="700"/>
   <br>
-  <em><strong>Figure 2a–2b — PCB Design Views (I).</strong> Left: 3D render showing component placement on the custom-shaped PCB — three NE555 (SOP-20, U1–U3), 74HC04 (SOIC-14, U5), three L293D (SOIC-8, U6–U8), MT3608 (SOT-23-6, U4), SMC Schottky diode (D1), SMD inductor (L1), XH-2A connectors (U9), 0805 passive components (R1–R11, C1–C8), and slide switch (SW2). Right: 2D top-layer copper routing with silkscreen overlay.</em>
+  <em><strong>Source schematic for Figure 2.</strong> The original EasyEDA schematic used to derive the drawing above. The complete PDF is <a href="./electronics/PCB_Base.pdf">electronics/PCB_Base.pdf</a>.</em>
+</p>
+
+### 2. Timing and phase relationships
+
+<p align="center">
+  <img src="./media/figures/signal_timing.png" alt="Hsiwu channel timing" width="100%"/>
+  <br>
+  <em><strong>Figure 3 — Channel timing and phase.</strong> Three NE555 outputs (SA, SB, SC) and their 74HC04 complements (MA, MB, MC) at the design point. The high time is ≈ 139 ms and the low time ≈ 69 ms, giving a 208 ms period and ≈ 67% duty. The phase offsets are illustrative: the channels are free-running and are not hard-synchronized. Each channel drives a mirrored motor pair.</em>
+</p>
+
+The H-bridge is driven by a complementary pair: when SA is high and /SA is low, the motor turns forward; when SA is low and /SA is high, it turns reverse. The motor therefore reciprocates at the same ~4.8 Hz rhythm as the timer. The 67% duty means the forward and reverse strokes are intentionally asymmetric; the wing can be tuned by changing R<sub>A</sub> and, within limits, by adjusting the RC network.
+
+### 3. PCB design
+
+<p align="center">
+  <img src="./media/photos/project/PCB_3d_top.png" alt="3D PCB render" width="32%"/>
+  <img src="./media/photos/project/PCB_top.png" alt="PCB top layer" width="32%"/>
+  <img src="./media/photos/project/PCB_bottom.png" alt="PCB bottom layer" width="32%"/>
+  <br>
+  <em><strong>Figure 4a–4c — PCB design views.</strong> Left: 3D render of the custom 19 × 80 mm board. Middle and right: top and bottom copper with silkscreen. The board contour follows the internal frame; five 2 mm mounting holes are provided.</em>
+</p>
+
+<details>
+<summary><strong>Raw routing views and fabrication files</strong></summary>
+
+<p align="center">
+  <img src="./media/photos/project/PCB_raw_top.png" alt="Raw top routing" width="45%"/>
+  <img src="./media/photos/project/PCB_raw_bottom.png" alt="Raw bottom routing" width="45%"/>
+  <br>
+  <em>Figure 4d–4e — Raw top and bottom copper routing without fill.</em>
+</p>
+
+- Gerber: [`electronics/output/gerber/`](electronics/output/gerber/)
+- BOM: [`electronics/output/bom/PCB_Base_BOM.xlsx`](electronics/output/bom/PCB_Base_BOM.xlsx)
+- Pick-and-place: [`electronics/output/pick_and_place/PCB_BASE.csv`](electronics/output/pick_and_place/PCB_BASE.csv)
+- Schematic PDF: [`electronics/PCB_Base.pdf`](electronics/PCB_Base.pdf)
+- EasyEDA source: [`electronics/source/JLC/PCB_Base.eprj2`](electronics/source/JLC/PCB_Base.eprj2)
+- Altium source: [`electronics/source/Altium Designer/`](electronics/source/Altium%20Designer/)
+
+</details>
+
+### 4. Mechanical architecture
+
+<p align="center">
+  <img src="./media/figures/wing_drive.png" alt="Wing drive and segment articulation" width="100%"/>
+  <br>
+  <em><strong>Figure 5 — Wing drive and segment articulation.</strong> (a) One wing carries three independently driven segments (L, M, T) and three geared hollow-cup motors; the opposite wing is a mirror image, giving six actuators in total. (b) The reference paper's crank-rocker: a continuously rotating crank drives a coupler and rocker. (c) The as-built prototype: each motor is coupled to a lead screw (P = 0.4 mm); the nut translates and drives the segment linkage, and the H-bridge reverses the motor each half-cycle. The 70° stroke is a reference target and has not yet been measured on the prototype.</em>
+</p>
+
+The mechanical design uses three segment types per wing — leading, middle, and trailing — each hinged at the body and driven independently. The assembly has 14 printable structural parts, six linkage-rod types, and M2/M3 fasteners. The current build is a **skeletal linkage**: no wing membrane is installed, so the mechanism demonstrates articulation rather than aerodynamic function.
+
+The reference paper's crank-rocker is retained as a benchmark, not as a claim about the as-built mechanism. The CAD assembly `final_assembly.SLDASM` is the authority for the actual linkage; the drawing in Figure 5c is the as-built interpretation from the CAD renders and bench photographs.
+
+<p align="center">
+  <img src="./media/photos/project/colored_version.png" alt="Full assembly render" width="70%"/>
+  <br>
+  <em><strong>Figure 6a — Full assembly render.</strong> The bilateral frame, six motors, lead screws, linkage rods, and custom PCB in the final assembly state.</em>
 </p>
 
 <p align="center">
-  <img src="./media/photos/project/PCB_bottom.png" alt="2D Bottom Layer" width="400"/>
-  <img src="./media/photos/project/PCB_raw_top.png" alt="Raw Top Routing" width="400"/>
-  <img src="./media/photos/project/PCB_raw_bottom.png" alt="Raw Bottom Routing" width="400"/>
+  <img src="./media/photos/project/top_view.png" alt="Top view" width="45%"/>
+  <img src="./media/photos/project/line_drawing.png" alt="Isometric wireframe" width="45%"/>
   <br>
-  <em><strong>Figure 2c–2e — PCB Design Views (II).</strong> Left to right: Bottom copper layer with silkscreen; raw top-layer routing trace (no fill); raw bottom-layer routing trace (no fill). The Gerber fabrication files are available in <code>electronics/output/gerber/</code>.</em>
-</p>
-
-### 2. Mechanical Structure (`/mechanical`)
-
-The mechanical assembly is designed in SolidWorks (`.SLDPRT` / `.SLDASM` source files) and manufactured via FDM 3D printing. The kinematic principles are adapted from the reference paper *"Design and Manufacture of Bionic Bat Aircraft"* (Qi & Zhang, 2020).
-
-#### 2.1 Kinematic Mechanisms (Reference Paper)
-
-The following kinematic schematics are reproduced from the reference paper. They illustrate the four core mechanisms that underlie the wing drive train:
-
-<p align="center">
-  <img src="./media/photos/reference/figure1.png" alt="Crank-Rocker Mechanism" width="400"/>
-  <img src="./media/photos/reference/figure2.png" alt="Linkage Dimensions" width="400"/>
-  <br>
-  <em><strong>Figure 3a–3b — Crank-Rocker Four-Bar Linkage.</strong> Left: Kinematic diagram of the crank-rocker mechanism that converts the motor shaft's continuous rotary motion into the rocker arm's oscillating up/down swing. The crank (driven by the geared hollow-cup DC motor) rotates continuously; the connecting rod transmits motion to the rocker, whose output angle determines the wing segment's flapping amplitude (~70° in the reference design). Right: Dimensioned linkage drawing with parameter table — key link lengths a/b/c/d/e/f/g/h/i/j/k and crank/rocker pivot angles α/β are dimensioned for the target 75° flapping stroke. The reference prototype uses linkage ratios optimized for a 205 mm wingspan.</em>
+  <em><strong>Figure 6b–6c — Mechanical views.</strong> Left: top view showing motor placement and linkage routing. Right: isometric wireframe of the kinematic skeleton.</em>
 </p>
 
 <p align="center">
-  <img src="./media/photos/reference/figure3.png" alt="Scissor Mechanism" width="400"/>
-  <img src="./media/photos/reference/figure4.png" alt="Leg Mechanism" width="400"/>
+  <img src="./media/photos/project/screw_movement.gif" alt="Lead screw animation" width="600"/>
   <br>
-  <em><strong>Figure 3c–3d — Scissor Expansion & Leg Drive Mechanism.</strong> Left: Scissor mechanism controlled by a lead screw (P = 0.4 mm pitch, d₂ = 1.74 mm effective diameter). The motor-driven lead screw advances/retracts a traveling nut, which pushes/pulls a scissor linkage to control wing membrane expansion and contraction. The reference paper calculates a lead screw driving torque M = 0.0064 N·mm. Right: Leg/transmission mechanism showing the motor-to-linkage coupling geometry, with pivot points O–O′ and reaction forces F<sub>A</sub>, F<sub>B</sub> resolved through static equilibrium analysis. The overall mechanical advantage is designed to deliver ~0.16 N of lift from a 3.7 V supply.</em>
+  <em><strong>Animation 1 — Lead-screw motion.</strong> The motor rotates the lead screw; the traveling nut advances and drives the segment linkage. The H-bridge reverses the motor every half-cycle. MP4: <a href="./media/videos/screw_movement.mp4">screw_movement.mp4</a>.</em>
 </p>
 
-#### 2.2 Project Mechanical Assembly
+### 5. Reference kinematics
 
-The project's mechanical assembly consists of the following sub-assemblies (all SolidWorks source files in `mechanical/source/`):
-
-| Sub-assembly | Path | Key Parts | Description |
-|-------------|------|-----------|-------------|
-| **Structural Frame** | `structural/` | `central_support`, `head_support`, `tail_bracket` | Left-right symmetric chassis; the central support forms the main body, with head/tail brackets anchoring the wing pivot points |
-| **Rod Linkages** | `rods/` | `rod_a`, `rod_bc`, `rod_d`, `rod_h`, `rod_ij`, `rod_kf` | Six linkage rod types forming the four-bar crank-rocker kinematic chains for each wing segment |
-| **Motor & Coupling** | `motor/` | `four-stage_geared_hollow_cup_motor`, `2-to-3_coupling` | Hollow-cup DC motor with 4-stage planetary gear reduction; 2-to-3 shaft coupler for connecting to the lead screw |
-| **Lead Screw Assembly** | `structural/` | `lead_screw`, `head_drive_shaft`, `bearing`, `center_bearing_cap`, `head_bearing_cover` | Lead screw (P = 0.4 mm) drives the scissor expansion linkage; supported by miniature bearings at both ends |
-| **Pivot Hardware** | `structural/` | `head_pin`, `tail_pin` | Precision hinge pins for wing segment articulation at the leading and trailing pivot points |
-| **Fasteners** | `fasteners/` | `SCA_M2_L10/L12/L14/L18`, `SLMNA-M2`, `SLMNA-M3` | M2 countersunk screws (10–18 mm lengths), M2/M3 lock nuts for frame assembly |
-| **Final Assembly** | `assembly/` | `final_assembly.SLDASM` | Master assembly file referencing all sub-components in their assembled positions |
+The four panels below are reproduced from Qi & Zhang (2020) and are included as the kinematic and force-analysis reference for this project. They show the paper's crank-rocker, linkage dimensions, scissor mechanism, and leg/transmission analysis. They are **not** the as-built prototype; see Figure 5 for the prototype's lead-screw chain.
 
 <p align="center">
-  <img src="./media/photos/project/screw_movement.gif" alt="Lead Screw Animation" width="600"/>
+  <img src="./media/photos/reference/figure1.png" alt="Reference crank-rocker" width="45%"/>
+  <img src="./media/photos/reference/figure2.png" alt="Reference linkage dimensions" width="45%"/>
   <br>
-  <em><strong>Figure 4 — Lead Screw Transmission Animation.</strong> Dynamic demonstration of the lead-screw-driven scissor mechanism. As the motor rotates the lead screw, the traveling nut advances linearly, pushing the scissor linkage open to expand the wing membrane area — or retracting to contract it. This coupled expansion/flapping motion is a key biomimetic feature that replicates the bat wing's variable-camber aerodynamics.</em>
-</p>
-
-<p align="center">
-  <img src="./media/photos/project/top_view.png" alt="Top View" width="400"/>
-  <img src="./media/photos/project/line_drawing.png" alt="Isometric Wireframe" width="400"/>
+  <img src="./media/photos/reference/figure3.png" alt="Reference scissor mechanism" width="45%"/>
+  <img src="./media/photos/reference/figure4.png" alt="Reference leg mechanism" width="45%"/>
   <br>
-  <em><strong>Figure 5a–5b — Mechanical Drawings.</strong> Left: Top/plan view — reveals the motor placement, linkage rod routing, and overall wingspan geometry. Right: Isometric wireframe view — a line-drawing render showing the complete kinematic skeleton with all linkage pivot points, rod connections, and structural frame members visible in a single perspective. The front elevation view is shown in the project banner above.</em>
+  <em><strong>Figure 7a–7d — Reference kinematics (Qi & Zhang, 2020).</strong> The paper's crank-rocker, dimensioned linkage, lead-screw/scissor expansion, and leg/transmission analysis. These figures are reproduced for scholarly reference; rights remain with the original authors and publisher. The paper PDF is available at <a href="./media/photos/reference/%E4%BB%BF%E7%94%9F%E8%9D%99%E8%9D%A0%E9%A3%9E%E8%A1%8C%E5%99%A8%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%88%B6%E9%80%A0_%E9%BD%90%E6%B4%A5%E6%B5%A9.pdf">media/photos/reference/仿生蝙蝠飞行器的设计制造_齐津浩.pdf</a>.</em>
 </p>
 
 ---
@@ -155,139 +219,172 @@ The project's mechanical assembly consists of the following sub-assemblies (all 
 ```
 HSIWU/
 ├── electronics/                 # PCB design files
-│   ├── source/                  #   LCEDA project (.eprj2) + Altium Designer source files (.schdoc, .pcbdoc)
-│   └── output/                  #   Gerber files, BOM, pick-and-place (.csv/.xlsx), PDF schematic
+│   ├── source/                  #   EasyEDA project (.eprj2) + Altium source
+│   └── output/                  #   Gerber, BOM, pick-and-place, schematic PDF
 ├── mechanical/                  # 3D CAD models (SolidWorks)
 │   ├── source/                  #   Native SLDPRT/SLDASM files
-│   │   ├── structural/          #     Frame, lead screw, bearings, pins, brackets
-│   │   ├── rods/                #     Six linkage rod types (a, bc, d, h, ij, kf)
-│   │   ├── motor/               #     Geared hollow-cup motor + shaft coupler
-│   │   ├── fasteners/           #     M2/M3 screws & lock nuts
-│   │   ├── pcb_3d_models/       #     PCB with all component 3D models placed
-│   │   └── assembly/            #     Master assembly file
-│   └── output/                  #   Export files — STEP (3D printing), STL (laser cutting)
+│   └── output/                  #   STEP (3D printing), STL (rod/laser source)
 ├── docs/                        # Technical documentation
-│   ├── en/                      #   English docs — theory of operation, mechanical design, assembly guide
-│   └── zh-CN/                   #   中文文档 — 工作原理、机械设计、组装指南
-├── BOM/                         # Bill of Materials spreadsheet (.xlsx)
-├── media/                       # Project media assets
-│   ├── photos/
-│   │   ├── project/             #   Renders, PCB views, mechanical drawings, test photos
-│   │   └── reference/           #   Reference paper figures and the original paper (PDF)
-│   └── videos/                  #   Demonstration videos (.mp4)
-├── .github/                     # GitHub community files
-│   ├── CODEOWNERS               #   Code ownership definitions
-│   ├── PULL_REQUEST_TEMPLATE.md #   PR template
-│   ├── ISSUE_TEMPLATE/          #   Bug report & feature request templates
-│   └── FUNDING.yml              #   Funding/sponsor configuration
-├── .gitignore                   # CAD/EDA/3D-printing-aware ignore rules
-├── .gitattributes               # Binary/text handling & diff configuration
-├── CHANGELOG.md                 # Version history (Keep a Changelog format)
-├── CONTRIBUTING.md              # Contributor guidelines (English)
-├── CONTRIBUTING.zh-CN.md        #   中文贡献者指南
-├── LICENSE.md                   # MIT License
-├── README.md                    # Project overview (English)
-└── README.zh-CN.md              # 项目概览（中文）
+│   ├── en/                      #   Theory, mechanical design, assembly guide
+│   └── zh-CN/                   #   中文文档
+├── BOM/                         # PCB bill of materials (.xlsx)
+├── media/
+│   ├── figures/                 #   Redrawn README figures (SVG + PNG)
+│   ├── photos/                  #   Renders, PCB views, reference figures, test photos
+│   └── videos/                  #   Demonstration video
+├── .github/                     # Community files and issue templates
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── CONTRIBUTING.zh-CN.md
+├── LICENSE.md
+├── README.md
+├── README.zh-CN.md
+└── README.fr.md
 ```
 
 ---
 
 ## Bill of Materials
 
-See [`BOM/`](BOM/) for the complete component spreadsheet. Key components:
+The complete PCB BOM is in [`BOM/PCB_Base_BOM.xlsx`](BOM/PCB_Base_BOM.xlsx); the same file is exported to [`electronics/output/bom/`](electronics/output/bom/). Key PCB components:
 
-| Category | Item | Qty | Notes |
-|----------|------|-----|-------|
-| **Frame** | 3D-printed parts (ABS/PLA) | — | Central support, head support, tail bracket, bearing caps; 0.2 mm layer height recommended |
-| **Fasteners** | M2 countersunk screws (10/12/14/18 mm) | — | SCA series |
-| | M2/M3 lock nuts | — | SLMNA series |
-| **Bearings** | Miniature ball bearings | — | For lead screw and pivot joints |
-| **Motors** | DC hollow-cup geared motors | 3 | Four-stage planetary gear reduction; one per wing segment |
-| **Power** | 3.7V LiPo battery | 1 | Single-cell |
-| **ICs** | NE555 timer (SOIC-8 equiv., on SOP-20 carrier) | 3 | Astable multivibrator configuration |
-| | 74HC04 hex inverter (SOIC-14) | 1 | Six NOT gates; three used for phase inversion |
-| | L293D dual H-bridge driver (SOIC-8 equiv.) | 3 | One half-bridge channel per motor |
-| | MT3608 boost converter (SOT-23-6) | 1 | 3.7V → 7.35V step-up |
-| **Passives** | Resistors, capacitors (0805) | — | Timing RC networks, decoupling, filter |
-| | Schottky diode (SMC) | 1 | Reverse-polarity protection |
-| | Power inductor (SMD, 7.3×6.8 mm) | 1 | MT3608 boost inductor |
-| | Adjustable resistors (SMD trimmer) | 3 | Per-segment frequency fine-tuning |
-| **Connectors** | XH-2A 2-pin header (P2.50) | — | Motor wire connections |
-| | Slide switch (SS12D07VG4) | 1 | Power on/off |
-| | Indicator LED (0805) | 1 | Green power-on indicator |
+| Ref | Part | Package | Qty | Notes |
+|---|---|---|---|---|
+| U1–U3 | L293DD013TR | SOP-20 | 3 | Dual H-bridge; drives two motors each |
+| U4 | MT3608 | SOT-23-6 | 1 | 3.7 V → 5.0 V boost |
+| U5 | 74HC04D | SOIC-14 | 1 | Hex inverter; three gates used |
+| U6–U8 | NE555DR | SOIC-8 | 3 | Astable timers |
+| U9 | XH-2A (P2.50) | TH 2-pin | 1 | Battery input |
+| C1, C2 | 22 µF | 0805 | 2 | Boost input/output |
+| C3, C5, C7 | 10 µF | SMD electrolytic | 3 | 555 timing capacitors |
+| C4, C6, C8 | 100 nF | 0805 | 3 | VCC decoupling |
+| R1 / R2 | 16 kΩ / 2.2 kΩ | 0805 | 1 / 1 | Feedback divider |
+| R3, R5, R7 | 10 kΩ | 0805 | 3 | 555 R<sub>B</sub> |
+| R4, R10, R11 | 100 kΩ trim | SMD trimmer | 3 | 555 R<sub>A</sub> |
+| R6 | 1 kΩ | 0805 | 1 | LED series resistor |
+| D1 | SS34 | SMC | 1 | Boost rectifier |
+| L1 | 10 µH | SMD 7.3 × 6.8 mm | 1 | Boost inductor |
+| LED1 | Green | 0805 | 1 | Power indicator |
+| SW2 | SS12D07VG4 | TH slide switch | 1 | Power switch |
+
+**Not in the PCB BOM (mechanical/system items):** six geared hollow-cup motors, six lead screws (P = 0.4 mm), miniature bearings, M2/M3 screws and lock nuts, a 3.7 V LiPo, motor wiring, and a wing membrane (not installed in the current prototype). A complete mechanical BOM is still to be added.
 
 ---
 
 ## How to Replicate
 
+<p align="center">
+  <img src="./media/figures/replication_workflow.png" alt="Replication workflow" width="100%"/>
+  <br>
+  <em><strong>Figure 8 — Replication workflow.</strong> Fabricate the PCB, assemble the SMT board, print or cut the structure, assemble the mechanism, then power up and tune. Each step has a measurable checkpoint; do not proceed until the previous checkpoint passes.</em>
+</p>
+
 ### 1. Electronics
-Open [`electronics/`](electronics/). The schematic is documented in `PCB_Base.pdf` and `PCB_Base_doc.png` (see **Figure 1**). The board can be manufactured directly from the Gerber files in `electronics/output/gerber/`, or you can re-export from the EasyEDA (LCEDA) project in `electronics/source/JLC/`. The pick-and-place file (`electronics/output/pick_and_place/PCB_BASE.csv`) and BOM (`electronics/output/bom/PCB_Base_BOM.xlsx`) are ready for SMT assembly services.
+
+1. Fabricate the board from [`electronics/output/gerber/`](electronics/output/gerber/) or re-export from the EasyEDA project in [`electronics/source/JLC/`](electronics/source/JLC/).
+2. Place the ICs using the package map: **U1–U3 = L293DD (SOP-20)**, **U6–U8 = NE555DR (SOIC-8)**, **U5 = 74HC04 (SOIC-14)**, **U4 = MT3608 (SOT-23-6)**, **U9 = XH-2A**. This mapping is the authoritative one for revision 1.0; older assembly notes that list U1–U3 as NE555 and U6–U8 as L293D are incorrect.
+3. Before power-up, check the 5 V rail for shorts and verify D1 orientation.
+4. Power the board from a **current-limited supply** first. Set the input to 3.7–3.8 V and the limit to a low value (e.g., 100 mA). The green LED should light; the 5 V rail should read ≈ 4.9–5.0 V.
+
+> **Polarity:** revision 1.0 has no reverse-polarity protection. Double-check the LiPo polarity before connecting it.
 
 ### 2. Mechanical
-Find the 3D models in [`mechanical/`](mechanical/). Export the parts to STL and print them on a standard FDM 3D printer (0.2 mm layer height recommended; ABS for structural durability or PLA for ease of printing). The STEP files in `mechanical/output/3dp/` are ready for direct slicing and printing. For laser-cut parts (rods), use the STL files in `mechanical/output/laser/`. To modify the design, open the native SolidWorks source files in `mechanical/source/` — all parts are fully parameterized.
 
-### 3. Assembly
-1. Solder all components onto the custom PCB according to the schematic (**Figure 1**). Refer to the PCB layout views (**Figure 2a–2e**) for component placement.
-2. Connect the three motor wires to the XH-2A headers on the PCB.
-3. 3D-print the structural frame parts: `central_support`, `head_support`, `tail_bracket`, `head_bearing_cover`, `center_bearing_cap`, `head_drive_shaft`, `head_pin`, `tail_pin`.
-4. 3D-print or laser-cut the linkage rods: `rod_a`, `rod_bc`, `rod_d`, `rod_h`, `rod_ij`, `rod_kf`.
-5. Assemble the frame using M2/M3 screws, lock nuts, and miniature bearings as specified in `final_assembly.SLDASM`. Refer to the mechanical drawings (**Figure 5a–5b**) and the front elevation banner for assembly reference.
-6. Mount the PCB onto the central support chassis.
+1. Print the 14 structural parts from [`mechanical/output/3dp/`](mechanical/output/3dp/) (STEP). Recommended: 0.2 mm layers, 0.4 mm nozzle, 3 perimeters, 20–30% infill, no supports.
+2. Print the six rod types from [`mechanical/source/rods/`](mechanical/source/rods/) (six copies of each, 36 rods total) or cut them from 2–3 mm acrylic/plywood. The STL files in [`mechanical/output/laser/`](mechanical/output/laser/) are geometry sources; laser cutters generally require DXF/SVG, so convert the outlines before cutting.
+3. Press the miniature bearings into their seats, then dry-fit the frame and linkages before installing motors.
+4. Mount the six motors, attach the 2-to-3 couplings and lead screws, and verify that every linkage moves freely through its full stroke by hand.
 
-### 4. Power Up
-Insert the 3.7V LiPo battery and flip the power switch (SW2). The onboard green LED (LED1) should illuminate, and the wings should begin flapping at the designed ~4.8 Hz frequency. The flapping rate can be fine-tuned by adjusting the three trimmer resistors (R4, R10, R11) that set each NE555's RC time constant.
+### 3. Assembly and wiring
+
+1. Mount the PCB on the central-support standoffs.
+2. The single XH-2A (U9) is the **battery input**. The motors connect to the board's M1–M6 motor pads; confirm the pad pairing against the PCB silkscreen before soldering. Do not follow older notes that describe multiple XH-2A motor connectors.
+3. Route motor wires away from the lead screws and hinge lines; secure them with small clips or ties.
+4. Mount the LiPo on the underside with foam tape and a strap.
+
+### 4. Power-up and tuning
+
+1. Place the mechanism on a soft surface and power up with the current-limited supply.
+2. Confirm the LED, the 5 V rail, and a ~4.8 Hz square wave on each NE555 output.
+3. Confirm that each channel has a complementary 74HC04 output.
+4. Adjust R4/R10/R11 to set the three channel frequencies. The channels are free-running; there is no hard sync.
+5. With the mechanism unloaded, verify that all six motors respond and that every segment reaches its full stroke without binding.
 
 ---
 
-## Demo & Testing
-
-During the powered-on test, the onboard green indicator LED illuminates and the 3D-printed robot executes the full flapping motion. A Tektronix TDS1001B-SC oscilloscope is used to monitor the ~4.8 Hz square-wave output from the NE555 oscillator stages and verify signal integrity.
+## Bench Validation
 
 <p align="center">
-  <img src="./media/photos/project/test1.JPG" alt="Assembly Setup" width="400"/>
-  <img src="./media/photos/project/test3.JPG" alt="PCB Soldering Setup" width="400"/>
+  <img src="./media/photos/project/test1.JPG" alt="Bench assembly setup" width="32%"/>
+  <img src="./media/photos/project/test2.JPG" alt="Oscilloscope test" width="32%"/>
+  <img src="./media/photos/project/test3.JPG" alt="PCB soldering setup" width="32%"/>
   <br>
-  <em><strong>Figure 6a–6b — Assembly & Fabrication.</strong> Left: Bench assembly setup — third-hand tool with magnifying glass holding the partially assembled mechanical frame; PCB, motors, and linkage rods visible on the work mat. Right: PCB soldering station — the custom-shaped board undergoing manual SMT soldering of 0805 passives and ICs.</em>
+  <em><strong>Figure 9a–9c — Bench assembly and test.</strong> Left: partially assembled frame on a third-hand tool. Middle: Tektronix TDS1001B-SC probing the analog board; the supply shows 3.8 V and 0.05 A. Right: hand-soldered SMT board. The scope confirms channel oscillation; the current reading is not a full-load measurement, and no thrust or flight data are reported.</em>
 </p>
 
-<p align="center">
-  <img src="./media/photos/project/test2.JPG" alt="Live Oscilloscope Test" width="600"/>
-  <br>
-  <em><strong>Figure 7 — Live Oscilloscope Test.</strong> Tektronix TDS1001B-SC digital storage oscilloscope probing the NE555 output waveform during a powered-on test. The scope displays the ~4.8 Hz square wave (period ≈ 208 ms) with voltage swing from 0 V to V<sub>CC</sub> (5 V logic rail), confirming correct astable multivibrator operation. Multiple channels allow simultaneous monitoring of all three motor drive signals for phase verification.</em>
-</p>
+**Verified on the bench:** the 3.7 V input and 5 V rail, the power LED, a square wave on the NE555 outputs consistent with the ~4.8 Hz design point, complementary 74HC04 outputs, and motor response on all channels.
+
+**Not yet verified:** wing-membrane integration, flapping angle, wingspan, total mass, static thrust, and flight. The reference paper's 205 mm / 17.81 g / 70° / 0.16 N figures are not measurements of this prototype.
 
 ---
 
 ## Design Specifications
 
-| Parameter | Value | Source |
-|-----------|-------|--------|
-| **Bionic Reference** | *Rhinolophus luctus* (great woolly horseshoe bat) | Reference paper |
-| **Wingspan** | 205 mm (reference) | Qi & Zhang, 2020 |
-| **Total Mass** | 17.81 g (reference) | Qi & Zhang, 2020 |
-| **Flapping Frequency** | ~4.8 Hz (this project) / ~10 Hz (reference) | NE555 RC network / paper |
-| **Flapping Angle** | ~70° (reference target) | Crank-rocker geometry |
-| **Power Supply** | 3.7V LiPo single-cell | This project |
-| **Motor Supply** | 7.35V (boosted) | MT3608 converter |
-| **Logic Supply** | 5V (regulated) | On-board LDO |
-| **Motor Type** | Hollow-cup DC, 4-stage planetary geared | ZWPD006006-26 (reference) |
-| **Lead Screw Pitch** | P = 0.4 mm, d₂ = 1.74 mm | Reference paper |
-| **Gear Ratio** | 1:4 (motor output : lead screw) | Reference paper |
-| **PCB Design Tools** | EasyEDA (LCEDA) + Altium Designer | This project |
-| **CAD Software** | SolidWorks (native .SLDPRT/.SLDASM) | This project |
-| **Manufacturing** | FDM 3D printing (frame) + FR-4 PCB | This project |
+| Parameter | This prototype (revision 1.0) | Reference (Qi & Zhang, 2020) |
+|---|---|---|
+| Power input | 3.7 V 1S LiPo | 3.7 V |
+| Motor rail | 5.0 V from MT3608 (≈ 4.96 V) | — |
+| Control | 3× NE555 + 74HC04 + 3× L293D | — |
+| Motors | 6× geared hollow-cup (model TBD) | ZWPD006006-26 |
+| Independent channels | 3; mirrored pairs | — |
+| Flapping frequency | ~4.8 Hz design point; bench oscillation observed | ~10 Hz |
+| Period / duty | 208 ms / ≈ 67% | — |
+| Flapping angle | 70° target; not yet measured | 70° |
+| Wingspan | not measured | 205 mm |
+| Total mass | not measured | 17.81 g |
+| Lift | not measured | ≈ 0.16 N |
+| PCB | 19 × 80 mm, 2-layer | — |
+| MCU / firmware | none | — |
+
+---
+
+## Known Limitations & Roadmap
+
+- **No membrane, no flight test.** The current prototype is a skeletal flapping mechanism. Membrane material, attachment, tensioning, and a flight/lift test are the next major step.
+- **No reverse-polarity protection.** Add a P-MOSFET or series Schottky diode in the battery path before field use.
+- **Floating 74HC04 inputs.** The three unused gates (4A/5A/6A) are unconnected in revision 1.0; tie them to GND or add pulldowns.
+- **NE555-to-74HC04 logic margin.** A bipolar NE555 at 5 V has a high-level output of roughly 3.3 V, while a 74HC04 at 5 V specifies V<sub>IH</sub> ≈ 3.5 V. The bench build works, but the margin is thin; consider a 74HCT04, a CMOS 555, or a higher timer rail in a future revision.
+- **Mechanical BOM and part numbers.** The PCB BOM is complete; the motors, lead screws, bearings, fasteners, and membrane still need supplier part numbers and quantities.
+- **Mechanism documentation.** The reference crank-rocker and the as-built lead-screw chain must be reconciled against `final_assembly.SLDASM`; the current drawing is an as-built interpretation.
+- **Performance data.** Mass, wingspan, flapping angle, thrust, and flight are unmeasured. Add a full-robot video and a static-thrust rig before claiming aerodynamic performance.
+- **Documentation drift.** The `docs/` theory and assembly pages still contain legacy 7.35 V/LDO and package/pin references; for revision 1.0, use this README, Figure 2, and the wiring notes above as the authoritative description.
+
+---
+
+## Documentation
+
+- [Theory of operation](docs/en/theory_of_operation.md) — power, NE555 timing, 74HC04 inversion, L293D drive.
+- [Mechanical design](docs/en/mechanical_design.md) — linkage kinematics, lead screw, frame, manufacturing.
+- [Assembly guide](docs/en/assembly_guide.md) — soldering, power-up checks, mechanical assembly, tuning.
+- [中文文档](docs/zh-CN/index.md) — 工作原理、机械设计、装配指南。
+- [CHANGELOG](CHANGELOG.md) — version history.
+- [CONTRIBUTING](CONTRIBUTING.md) — contribution guidelines.
+- [Version française](README.fr.md) — présentation du projet en français.
+- **Redrawn figure sources (SVG):** [Figure 1](media/figures/system_overview.svg) · [Figure 2](media/figures/electronics_architecture.svg) · [Figure 3](media/figures/signal_timing.svg) · [Figure 5](media/figures/wing_drive.svg) · [Figure 8](media/figures/replication_workflow.svg).
+
+> The redrawn figures in `media/figures/` are editable SVG with 2400 px PNG previews. The SVG text is live (Helvetica/Arial) and the vector source can be edited in Illustrator, Inkscape, or draw.io.
 
 ---
 
 ## License
 
-Distributed under the [MIT License](LICENSE.md).
+Distributed under the [MIT License](LICENSE.md). The MIT grant covers the original project files in this repository. It does **not** cover the third-party reference paper, its figures, or the Hsi Wu character image; those remain with their respective rights holders and are included for scholarly/naming reference only. If you reuse the design, an acknowledgment is appreciated but not required.
 
 ---
 
 ## Acknowledgments
 
-- **Reference Work** — *"Design and Manufacture of Bionic Bat Aircraft"* (Qi Jinhao, Zhang Weiping, 2020), published in *Machine Design and Research* (Vol. 36, No. 5, pp. 38–43), Shanghai Jiao Tong University. This paper provides the theoretical foundation for bat flight kinematics, four-bar linkage design, scissor mechanism force analysis, and prototype validation methodology upon which this project's mechanical design is based.
-- **Name Inspiration** — The character **Hsi Wu** (西木, the Sky Demon) from the animated series *Jackie Chan Adventures* (《成龙历险记》), whose iconic bat-like form inspired the project's name and its tribute to segmented-wing biomechanics.
-- **Tools** — SolidWorks (mechanical CAD), EasyEDA / LCEDA (PCB design), Altium Designer (schematic capture), Tektronix TDS1001B-SC (test & measurement).
-- **Inspiration** — FESTO BionicOpter and Bat Bot B2 (Caltech/UIUC) for demonstrating the feasibility of bio-inspired bat flight; the broader bat flight biomechanics literature (Swartz et al., Tian et al., Wolf et al.) for wing membrane mechanics and flapping kinematics research.
+- **Reference work** — Qi Jinhao & Zhang Weiping, “Design and Manufacture of Bionic Bat Aircraft,” *Machine Design and Research*, Vol. 36, No. 5 (2020), pp. 38–43. The paper provides the bat-flight kinematics, four-bar linkage, scissor mechanism, and prototype validation that frame this project.
+- **Name inspiration** — Hsi Wu (西木), the Sky Demon from *Jackie Chan Adventures*.
+- **Tools** — SolidWorks, EasyEDA/LCEDA, Altium Designer, Tektronix TDS1001B-SC.
+- **Inspiration** — FESTO BionicOpter, Bat Bot B2 (Caltech/UIUC), and the bat-flight biomechanics literature (Swartz et al., Tian et al., Wolf et al.).

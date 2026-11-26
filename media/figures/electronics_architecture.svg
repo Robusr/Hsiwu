@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183mm" height="110mm" viewBox="0 0 518.74 311.81">
+<defs>
+<marker id="a-ink" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#333333"/></marker>
+<marker id="a-ctrl" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#1F5FA8"/></marker>
+<marker id="a-drive" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B23A2E"/></marker>
+<marker id="a-power" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#B26A00"/></marker>
+<marker id="a-mech" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#5B6570"/></marker>
+<marker id="a-accent" markerWidth="4.2" markerHeight="4.2" refX="3.7" refY="2.1" orient="auto"><path d="M0,0 L4.2,2.1 L0,4.2 z" fill="#0F7A6C"/></marker>
+</defs>
+<rect width="518.74" height="311.81" fill="#FFFFFF"/>
+<text x="259.37" y="16.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.40" font-weight="bold" fill="#1A1A1A" >Hsiwu electronics: one 5 V rail and three analog drive channels</text>
+<text x="259.37" y="27.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.40" font-weight="normal" fill="#1A1A1A" >Final PCB v1.0  ·  MT3608 boost  ·  3× NE555 astable  ·  74HC04 inversion  ·  3× L293D dual H-bridge  ·  6 motors</text>
+<line x1="10.00" y1="34.00" x2="508.74" y2="34.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<rect x="10.00" y="42.00" width="195.00" height="208.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="213.00" y="42.00" width="296.00" height="208.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<rect x="10.00" y="258.00" width="499.00" height="46.00" rx="0" fill="none" stroke="#D9D9D9" stroke-width="0.7"/>
+<text x="13.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="8.00" font-weight="bold" fill="#1A1A1A" >(a)  Power tree and 5 V rail</text>
+<text x="216.00" y="51.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="8.00" font-weight="bold" fill="#1A1A1A" >(b)  Three-channel analog drive</text>
+<rect x="24.00" y="70.00" width="18.00" height="10.00" rx="1.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="27.00" y1="81.50" x2="27.00" y2="84.00" stroke="#1A1A1A" stroke-width="0.8"/>
+<line x1="39.00" y1="81.50" x2="39.00" y2="84.00" stroke="#1A1A1A" stroke-width="0.8"/>
+<text x="33.00" y="77.20" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >3.7 V</text>
+<text x="24.00" y="90.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >1S LiPo · U9 XH-2A</text>
+<path d="M 42.00,75.00 L 54.00,75.00" fill="none" stroke="#5B6570" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-mech)"/>
+<rect x="54.00" y="67.00" width="32.00" height="16.00" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="0.8"/>
+<text x="70.00" y="77.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#1A1A1A" >SW2</text>
+<path d="M 86.00,75.00 L 94.00,75.00" fill="none" stroke="#5B6570" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-mech)"/>
+<rect x="94.00" y="58.00" width="76.00" height="34.00" rx="3" fill="#FFF4E0" stroke="#B26A00" stroke-width="0.9"/>
+<text x="132.00" y="70.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >MT3608 boost</text>
+<text x="132.00" y="79.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.90" font-weight="normal" fill="#1A1A1A" >3.7 → 5.0 V</text>
+<path d="M 170.00,75.00 L 190.00,75.00" fill="none" stroke="#B26A00" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-power)"/>
+<line x1="190.00" y1="75.00" x2="200.00" y2="75.00" stroke="#B26A00" stroke-width="1.0"/>
+<text x="196.00" y="70.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#B26A00" >5 V</text>
+<rect x="20.00" y="102.00" width="166.00" height="120.00" rx="2" fill="none" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="103.00" y="108.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.00" font-weight="bold" fill="#1A1A1A" >Power path components</text>
+<text x="26.00" y="120.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >U4 MT3608 · L1 10 µH · D1 SS34</text>
+<text x="26.00" y="129.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >C1 22 µF on VIN · C2 22 µF on 5 V</text>
+<text x="26.00" y="139.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >R1 16 kΩ / R2 2.2 kΩ feedback divider</text>
+<text x="26.00" y="148.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >Vout = 0.6 (1 + R1/R2) ≈ 4.96 V</text>
+<text x="26.00" y="158.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >LED1 + R6 1 kΩ power indicator</text>
+<text x="26.00" y="167.50" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >D1 is the boost rectifier; no LDO</text>
+<text x="26.00" y="177.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="normal" fill="#1A1A1A" >No reverse-polarity protection in rev 1.0</text>
+<text x="103.00" y="196.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >One 5 V rail supplies NE555, 74HC04,</text>
+<text x="103.00" y="204.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >L293D logic, and L293D motor drive.</text>
+<text x="103.00" y="214.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#B26A00" >5 V rail → NE555 · 74HC04 · L293D</text>
+<line x1="218.00" y1="62.00" x2="505.00" y2="62.00" stroke="#B26A00" stroke-width="1.0"/>
+<text x="218.00" y="59.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.60" font-weight="bold" fill="#B26A00" >5 V rail  ·  all ICs</text>
+<rect x="220.00" y="78.00" width="60.00" height="38.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="250.00" y="90.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 A</text>
+<text x="250.00" y="100.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1A1A1A" >U6 · 4.8 Hz</text>
+<text x="225.00" y="82.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >SA</text>
+<text x="276.00" y="82.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<line x1="280.00" y1="96.00" x2="292.00" y2="96.00" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="284.00" y="93.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SA</text>
+<rect x="292.00" y="82.00" width="30.00" height="28.00" rx="3" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.9"/>
+<polygon points="299.00,91.00 299.00,101.00 308.00,96.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="309.50" cy="96.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<text x="307.00" y="106.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >U5A</text>
+<rect x="334.00" y="73.00" width="118.00" height="46.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="393.00" y="79.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1A1A1A" >L293D A  (U1)</text>
+<text x="448.00" y="79.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<rect x="342.00" y="87.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="366.00" y="98.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H1</text>
+<text x="366.00" y="106.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M1</text>
+<rect x="398.00" y="87.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="422.00" y="98.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H2</text>
+<text x="422.00" y="106.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M2</text>
+<line x1="334.00" y1="92.00" x2="338.00" y2="92.00" stroke="#1F5FA8" stroke-width="0.8"/>
+<text x="332.00" y="93.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SA</text>
+<line x1="334.00" y1="100.00" x2="338.00" y2="100.00" stroke="#0F7A6C" stroke-width="0.8"/>
+<text x="332.00" y="101.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#0F7A6C" >/A</text>
+<path d="M 452.00,93.00 L 460.00,93.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 452.00,102.00 L 460.00,102.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="469.00" cy="90.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="90.00" x2="466.20" y2="90.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="469.00" cy="103.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="103.00" x2="466.20" y2="103.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="476.00" y="92.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M1</text>
+<text x="476.00" y="105.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M2</text>
+<rect x="220.00" y="134.00" width="60.00" height="38.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="250.00" y="146.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 B</text>
+<text x="250.00" y="156.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1A1A1A" >U7 · 4.8 Hz</text>
+<text x="225.00" y="138.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >SB</text>
+<text x="276.00" y="138.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<line x1="280.00" y1="152.00" x2="292.00" y2="152.00" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="284.00" y="149.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SB</text>
+<rect x="292.00" y="138.00" width="30.00" height="28.00" rx="3" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.9"/>
+<polygon points="299.00,147.00 299.00,157.00 308.00,152.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="309.50" cy="152.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<text x="307.00" y="162.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >U5B</text>
+<rect x="334.00" y="129.00" width="118.00" height="46.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="393.00" y="135.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1A1A1A" >L293D B  (U2)</text>
+<text x="448.00" y="135.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<rect x="342.00" y="143.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="366.00" y="154.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H1</text>
+<text x="366.00" y="162.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M3</text>
+<rect x="398.00" y="143.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="422.00" y="154.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H2</text>
+<text x="422.00" y="162.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M4</text>
+<line x1="334.00" y1="148.00" x2="338.00" y2="148.00" stroke="#1F5FA8" stroke-width="0.8"/>
+<text x="332.00" y="149.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SB</text>
+<line x1="334.00" y1="156.00" x2="338.00" y2="156.00" stroke="#0F7A6C" stroke-width="0.8"/>
+<text x="332.00" y="157.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#0F7A6C" >/B</text>
+<path d="M 452.00,149.00 L 460.00,149.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 452.00,158.00 L 460.00,158.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="469.00" cy="146.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="146.00" x2="466.20" y2="146.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="469.00" cy="159.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="159.00" x2="466.20" y2="159.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="476.00" y="148.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M3</text>
+<text x="476.00" y="161.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M4</text>
+<rect x="220.00" y="190.00" width="60.00" height="38.00" rx="3" fill="#EAF2FB" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="250.00" y="202.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.70" font-weight="bold" fill="#1A1A1A" >NE555 C</text>
+<text x="250.00" y="212.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="normal" fill="#1A1A1A" >U8 · 4.8 Hz</text>
+<text x="225.00" y="194.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1F5FA8" >SC</text>
+<text x="276.00" y="194.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<line x1="280.00" y1="208.00" x2="292.00" y2="208.00" stroke="#1F5FA8" stroke-width="0.9"/>
+<text x="284.00" y="205.50" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SC</text>
+<rect x="292.00" y="194.00" width="30.00" height="28.00" rx="3" fill="#E6F4F1" stroke="#0F7A6C" stroke-width="0.9"/>
+<polygon points="299.00,203.00 299.00,213.00 308.00,208.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6" stroke-linejoin="round"/>
+<circle cx="309.50" cy="208.00" r="1.00" fill="#FFFFFF" stroke="#0F7A6C" stroke-width="0.6"/>
+<text x="307.00" y="218.00" text-anchor="#0F7A6C" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >U5C</text>
+<rect x="334.00" y="185.00" width="118.00" height="46.00" rx="3" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.9"/>
+<text x="393.00" y="191.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="6.20" font-weight="bold" fill="#1A1A1A" >L293D C  (U3)</text>
+<text x="448.00" y="191.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#B26A00" >5 V</text>
+<rect x="342.00" y="199.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="366.00" y="210.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H1</text>
+<text x="366.00" y="218.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M5</text>
+<rect x="398.00" y="199.00" width="48.00" height="26.00" rx="2" fill="#FFFFFF" stroke="#B23A2E" stroke-width="0.7"/>
+<text x="422.00" y="210.00" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >H2</text>
+<text x="422.00" y="218.00" text-anchor="#B23A2E" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M6</text>
+<line x1="334.00" y1="204.00" x2="338.00" y2="204.00" stroke="#1F5FA8" stroke-width="0.8"/>
+<text x="332.00" y="205.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#1F5FA8" >SC</text>
+<line x1="334.00" y1="212.00" x2="338.00" y2="212.00" stroke="#0F7A6C" stroke-width="0.8"/>
+<text x="332.00" y="213.00" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="bold" fill="#0F7A6C" >/C</text>
+<path d="M 452.00,205.00 L 460.00,205.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<path d="M 452.00,214.00 L 460.00,214.00" fill="none" stroke="#B23A2E" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a-drive)"/>
+<circle cx="469.00" cy="202.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="202.00" x2="466.20" y2="202.00" stroke="#B23A2E" stroke-width="0.8"/>
+<circle cx="469.00" cy="215.00" r="2.80" fill="#FBEDEA" stroke="#B23A2E" stroke-width="0.8"/><line x1="464.20" y1="215.00" x2="466.20" y2="215.00" stroke="#B23A2E" stroke-width="0.8"/>
+<text x="476.00" y="204.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M5</text>
+<text x="476.00" y="217.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >M6</text>
+<text x="218.00" y="238.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >R3/R5/R7 = 10 kΩ  ·  R4/R10/R11 = 100 kΩ trim  ·  C3/C5/C7 = 10 µF</text>
+<text x="218.00" y="246.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.40" font-weight="normal" fill="#1A1A1A" >f = 1.44 / ((R_A + 2R_B) C) ≈ 4.8 Hz  ·  duty ≈ 67 %  ·  T = 208 ms</text>
+<text x="14.00" y="268.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >Package map</text>
+<text x="14.00" y="278.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >U1–U3</text>
+<text x="44.00" y="278.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >L293DD</text>
+<text x="78.00" y="278.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >SOP-20</text>
+<text x="116.00" y="278.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >dual H-bridge</text>
+<text x="14.00" y="283.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >U4</text>
+<text x="44.00" y="283.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >MT3608</text>
+<text x="78.00" y="283.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >SOT-23-6</text>
+<text x="116.00" y="283.60" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >boost converter</text>
+<text x="14.00" y="289.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >U5</text>
+<text x="44.00" y="289.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >74HC04</text>
+<text x="78.00" y="289.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >SOIC-14</text>
+<text x="116.00" y="289.20" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >hex inverter</text>
+<text x="14.00" y="294.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >U6–U8</text>
+<text x="44.00" y="294.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >NE555DR</text>
+<text x="78.00" y="294.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >SOIC-8</text>
+<text x="116.00" y="294.80" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >astable timer</text>
+<text x="14.00" y="300.40" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >U9</text>
+<text x="44.00" y="300.40" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >XH-2A</text>
+<text x="78.00" y="300.40" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >TH 2-pin</text>
+<text x="116.00" y="300.40" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.00" font-weight="normal" fill="#1A1A1A" >battery input</text>
+<line x1="190.00" y1="266.00" x2="190.00" y2="300.00" stroke="#D9D9D9" stroke-width="0.6"/>
+<text x="198.00" y="268.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.80" font-weight="bold" fill="#1A1A1A" >Motor map and notes</text>
+<text x="198.00" y="278.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >Channel A → M1/M2   ·   B → M3/M4   ·   C → M5/M6</text>
+<text x="198.00" y="286.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#1A1A1A" >Left and right wings are mirrored pairs; 3 independent channels drive 6 motors.</text>
+<text x="198.00" y="294.00" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="5.20" font-weight="normal" fill="#B23A2E" >D1 is the boost rectifier. No LDO. Rev 1.0 has no reverse-polarity protection.</text>
+</svg>
